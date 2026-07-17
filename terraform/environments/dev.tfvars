@@ -5,6 +5,7 @@ tags = {
   environment = "dev"
   project     = "demo"
   owner       = "platform"
+  suraj       = "suraj"
 }
 
 sql_server_name   = "sql-demo-dev-0001"
